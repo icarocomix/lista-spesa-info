@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy – Lista Spesa Condivisa</title>
+<meta name="description" content="Quali dati usa Lista Spesa Condivisa, dove li conserva e come cancellarli.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="in">
+    <h1>Informativa sulla privacy</h1>
+    <p>Lista Spesa Condivisa – app Android e pagina web</p>
+    <nav aria-label="Pagine">
+      <a href="./">Presentazione</a>
+      <a href="privacy.html" aria-current="page">Informativa sulla privacy</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>In breve</h2>
+    <ul>
+      <li>L'app non ha server propri: le liste restano nel Google Drive degli utenti e sui loro dispositivi.</li>
+      <li>Non raccoglie statistiche, non mostra pubblicità e non vende né cede dati a nessuno.</li>
+      <li>L'accesso a Google Drive serve solo a leggere e scrivere il file della lista nella cartella condivisa scelta dall'utente.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Chi è responsabile</h2>
+    <p>Lista Spesa Condivisa è un progetto personale, non commerciale, curato dall'autore del repository GitHub <a href="https://github.com/icarocomix/lista-spesa-info">icarocomix/lista-spesa-info</a>. Per domande o richieste sui dati si può aprire una <a href="https://github.com/icarocomix/lista-spesa-info/issues">segnalazione su GitHub</a>.</p>
+  </section>
+
+  <section>
+    <h2>Quali dati usa</h2>
+    <ul>
+      <li><strong>Account Google:</strong> indirizzo email e nome visualizzato, per mostrare con quale account si è collegati e per ottenere da Google l'autorizzazione all'uso di Drive.</li>
+      <li><strong>Contenuto delle liste:</strong> nomi e colori delle liste, voci, sotto-voci, spunte e ordine, con la data dell'ultima modifica di ciascun elemento.</li>
+      <li><strong>Dati tecnici di sincronizzazione:</strong> un'etichetta del dispositivo (un codice casuale sul telefono, «web» sul computer), scritta nel file della lista per sapere chi l'ha aggiornato per ultimo, e gli identificativi della cartella e del file su Drive.</li>
+    </ul>
+    <p>L'app non usa posizione, contatti, fotocamera, microfono, né altri dati del telefono o dell'account Google.</p>
+  </section>
+
+  <section>
+    <h2>Come usa Google Drive</h2>
+    <p>L'app chiede l'autorizzazione a Google Drive. Con questa autorizzazione:</p>
+    <ul>
+      <li>cerca per nome la cartella indicata dall'utente (per esempio «ListaSpesaCondivisa»);</li>
+      <li>legge e scrive al suo interno il file <code>spesa.json</code>, creandolo se manca;</li>
+      <li>se due dispositivi creano il file nello stesso momento, sposta nel cestino il duplicato creato da sé stessa.</li>
+    </ul>
+    <p>Non apre, non modifica e non cancella altri file o cartelle. La cartella e il file restano di proprietà degli utenti, che possono vederli, condividerli o eliminarli direttamente da Google Drive.</p>
+    <p>L'uso e il trasferimento ad altre app delle informazioni ricevute dalle API di Google rispettano le <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme sui dati utente dei servizi API di Google</a>, inclusi i requisiti di Uso limitato.</p>
+  </section>
+
+  <section>
+    <h2>Dove sono conservati i dati</h2>
+    <ul>
+      <li><strong>Google Drive:</strong> il file <code>spesa.json</code> nella cartella condivisa dagli utenti, alle condizioni di Google.</li>
+      <li><strong>Telefono (app Android):</strong> una copia delle liste in un database locale, account e impostazioni nella memoria privata dell'app. I token di accesso sono gestiti da Google Play Services e non vengono salvati dall'app. Il backup automatico dell'app è disattivato.</li>
+      <li><strong>Computer (pagina web):</strong> la pagina gira con l'account Google di chi la apre, tramite Google Apps Script. Conserva il collegamento alla cartella nelle proprietà utente di Apps Script e una copia delle liste nella memoria locale del browser.</li>
+    </ul>
+    <p>Nessun dato viene inviato a server dell'autore o di terze parti diverse da Google.</p>
+  </section>
+
+  <section>
+    <h2>Con chi sono condivisi</h2>
+    <p>Le liste sono visibili solo alle persone con cui l'utente ha condiviso la cartella su Google Drive. L'autore dell'app non ha accesso ai dati degli utenti.</p>
+  </section>
+
+  <section>
+    <h2>Come cancellare i dati e revocare l'accesso</h2>
+    <ul>
+      <li><strong>App Android:</strong> Impostazioni → Disconnetti account. Il comando revoca l'autorizzazione a Drive e cancella dal telefono liste, account e impostazioni. La disinstallazione cancella comunque tutti i dati locali.</li>
+      <li><strong>Pagina web:</strong> «Cambia cartella» scollega la cartella; i dati locali del browser si cancellano dalle impostazioni del browser (dati dei siti).</li>
+      <li><strong>Autorizzazioni Google:</strong> si possono revocare in qualsiasi momento da <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li><strong>Liste:</strong> si eliminano cancellando il file <code>spesa.json</code> o la cartella da Google Drive.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Minori</h2>
+    <p>L'app non è rivolta specificamente ai minori e non raccoglie consapevolmente dati che li riguardano oltre a quelli descritti sopra.</p>
+  </section>
+
+  <section>
+    <h2>Modifiche a questa informativa</h2>
+    <p>Eventuali modifiche vengono pubblicate su questa pagina, con la data di aggiornamento.</p>
+  </section>
+</main>
+<footer><p class="muted">Ultimo aggiornamento: 16 dicembre 2026.</p></footer>
+</body>
+</html>

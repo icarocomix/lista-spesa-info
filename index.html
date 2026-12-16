@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista Spesa Condivisa</title>
+<meta name="description" content="Lista della spesa condivisa tra telefono Android e computer, salvata nel Google Drive degli utenti.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="in">
+    <h1>Lista Spesa Condivisa</h1>
+    <p>La lista della spesa di casa, aggiornata su tutti i telefoni e sul computer.</p>
+    <nav aria-label="Pagine">
+      <a href="./">Presentazione</a>
+      <a href="privacy.html">Informativa sulla privacy</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Che cos'è</h2>
+    <p>Lista Spesa Condivisa è un'app per uso personale e familiare. Più persone scrivono sulla stessa lista della spesa: un'app per telefoni Android e una pagina web per il computer.</p>
+    <ul>
+      <li>Liste separate e colorate (supermercato, farmacia, casa…), con voci e sotto-voci.</li>
+      <li>Si spunta ciò che è già nel carrello; le voci si riordinano trascinandole.</li>
+      <li>Funziona anche senza rete: le modifiche partono appena la connessione torna.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Dove finiscono i dati</h2>
+    <p>Non c'è nessun server dell'app. Le liste sono un unico file, <code>spesa.json</code>, in una cartella di Google Drive che gli utenti si condividono tra loro. Ogni dispositivo ne tiene una copia locale per lavorare anche offline.</p>
+    <p>L'accesso a Google Drive serve solo a trovare quella cartella e a leggere e scrivere quel file. I dettagli sono nell'<a href="privacy.html">informativa sulla privacy</a>.</p>
+  </section>
+  <section>
+    <h2>Chi può usarla</h2>
+    <p>L'app non è distribuita sui negozi di applicazioni: viene installata dalle persone che condividono la lista. Per segnalazioni o domande si può aprire una segnalazione nel <a href="https://github.com/icarocomix/lista-spesa-info/issues">repository del progetto su GitHub</a>.</p>
+  </section>
+</main>
+<footer><p class="muted">Ultimo aggiornamento: 16 dicembre 2026.</p></footer>
+</body>
+</html>
